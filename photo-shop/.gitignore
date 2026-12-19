@@ -1,0 +1,13 @@
+﻿# Runtime deps (never commit)
+node_modules/
+tooling/node_modules/
+sunset-studio/tooling/
+
+# Generated review evidence (can always be regenerated)
+sunset-studio/review/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+
